@@ -10,20 +10,22 @@
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
   <style>
-      #nav-links .admin-login{display:inline-flex;align-items:center;gap:.4rem;align-self:center;white-space:nowrap;padding:.48rem .75rem;border:1px solid var(--coral);border-radius:.35rem;color:var(--ink);opacity:1;font-weight:800;line-height:1.15}
-      #nav-links .admin-login:hover,#nav-links .admin-login:focus-visible{background:var(--coral);color:white}
-      @media(min-width:761px) and (max-width:1050px){#nav-links{gap:.8rem}}
-      @media(max-width:760px){#nav-links .admin-login{align-self:flex-start}}
+      .header-actions{display:flex;align-items:center;gap:1rem;flex-shrink:0}
+      .header-actions .admin-login{display:inline-flex;align-items:center;justify-content:center;gap:.38rem;white-space:nowrap;padding:.62rem .85rem;border:1px solid var(--ink);border-radius:.35rem;background:var(--ink);color:white;font-size:.85rem;font-weight:800;line-height:1.15}
+      .header-actions .admin-login:hover,.header-actions .admin-login:focus-visible{background:var(--coral);border-color:var(--coral);color:var(--ink)}
+      .header-actions .admin-login:focus-visible{outline:2px solid var(--coral);outline-offset:3px}
+      @media(min-width:761px) and (max-width:1050px){#nav-links{gap:.8rem}.header-actions{gap:.65rem}}
+      @media(max-width:760px){.header-actions{gap:.65rem}.header-actions .admin-login{padding:.52rem .65rem;font-size:.8rem}.header-actions .menu-toggle{padding:.5rem 0}}
+      @media(max-width:380px){.site-header{padding:0 1rem}.header-actions{gap:.45rem}.header-actions .admin-login{gap:.2rem;padding:.5rem .45rem}}
     </style>
   </head>
   <body>
     <header class="site-header" id="top">
       <a class="logo" href="#top" aria-label="HUSNOOR home">HUS<span>NOOR</span></a>
-      <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
       <nav id="nav-links" aria-label="Main navigation">
-        <a class="active" href="#top">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#work">Work</a><a href="#contact">Contact</a><a class="admin-login" href="https://ledgerflow-avco-20261224.electtoucan512.chatgpt.site" target="_blank" rel="noopener noreferrer" aria-label="Admin Login — restricted operations workspace" title="Restricted admin access; opens the protected HUSNOOR operations workspace"><svg width="15" height="15" viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="4" y="9" width="12" height="8" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M6.5 9V6a3.5 3.5 0 0 1 7 0v3" stroke="currentColor" stroke-width="1.6"/></svg>Admin Login</a>
+        <a class="active" href="#top">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#work">Work</a><a href="#contact">Contact</a>
       </nav>
-      <a class="header-cta" href="#contact">Let's talk</a>
+      <div class="header-actions"><a class="admin-login" href="https://ledgerflow-avco-20261224.electtoucan512.chatgpt.site" target="_blank" rel="noopener noreferrer" aria-label="Admin Login — restricted operations workspace" title="Restricted admin access; opens the protected HUSNOOR operations workspace"><svg width="15" height="15" viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="4" y="9" width="12" height="8" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M6.5 9V6a3.5 3.5 0 0 1 7 0v3" stroke="currentColor" stroke-width="1.6"/></svg>Admin Login</a><button class="menu-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button><a class="header-cta" href="#contact">Let's talk</a></div>
     </header>
 
     <main>
