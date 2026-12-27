@@ -1,0 +1,159 @@
+/* HUSNOOR mobile-first usability refinements; desktop design retained. */
+.mobile-account-select,.mobile-project-summary,.mobile-timeline-hint,.mobile-add-task{display:none}
+.planner-heading-actions{display:flex;align-items:center;justify-content:space-between;gap:10px}
+@media(max-width:900px){
+  .accounting-mode main,.planner-main,.portal-main,.plan-wrap,.card,.invoice,.invoice-grid,.invoice-bottom,.plan-filters,.plan-form{min-width:0;max-width:100%}
+  .accounting-mode .scroll,.planner-mode .scroll,.timeline-scroll,.plan-calendar-scroll{max-width:100%;overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
+}
+@media(max-width:760px){
+  html{-webkit-text-size-adjust:100%}
+  body{overflow-wrap:anywhere}
+  .portal-shell{padding:16px max(16px,env(safe-area-inset-left)) max(18px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-right))}
+  .portal-header .lf-brand{font-size:20px;gap:8px}
+  .portal-header .portal-header-actions .portal-private{display:none}
+  .portal-welcome{padding:30px 0 24px}
+  .portal-welcome h1{font-size:clamp(32px,9vw,42px);letter-spacing:-1.4px}
+  .portal-card{border-radius:16px}
+  .portal-card-top{padding:15px 17px 10px}
+  .portal-visual{height:123px;margin:0 17px}
+  .portal-card-copy{padding:16px 17px 17px}
+  .portal-card-copy h2{font-size:22px}
+  .portal-card-copy p{font-size:16px}
+  .portal-tags span{font-size:13px}
+  .portal-cta{min-height:46px;font-size:16px;padding:12px}
+  .portal-notice p{font-size:14px}
+  .portal-footer{flex-wrap:wrap}
+  .github-demo-login{padding:14px}
+  .github-demo-login .demo-entry{max-width:100%;min-width:0}
+  .demo-login-card{padding:22px}
+  .demo-login-card h1{font-size:28px}
+  .demo-login-card input,.demo-login-card button{font-size:16px;min-height:44px}
+  .demo-back{min-height:44px;display:inline-flex;align-items:center}
+  .demo-logout button,.workspace-home,.accounting-home{min-height:44px}
+  .workspace-top{gap:7px;padding:10px 12px;flex-wrap:wrap}
+  .workspace-top .lf-brand{font-size:18px;gap:6px}
+  .workspace-top .lf-brand-icon{width:32px;height:32px}
+  .workspace-top-actions{gap:6px}
+  .workspace-top-actions .workspace-private{display:none}
+  .workspace-top-actions .workspace-home,.workspace-top-actions .demo-logout button{padding:7px 10px;font-size:14px}
+  .workspace-home .workspace-icon{width:17px;height:17px;flex-basis:17px}
+  .accounting-mode .layout{display:block}
+  .accounting-mode aside{display:grid;grid-template-columns:1fr auto auto;gap:9px;align-items:center;height:auto;padding:13px 12px;position:relative;overflow:visible}
+  .accounting-brand{grid-column:1;display:block;margin:0}
+  .accounting-brand .lf-brand{gap:7px;font-size:19px}
+  .accounting-brand .lf-brand>span:last-child{font-size:19px}
+  .accounting-brand .lf-brand-icon{width:33px;height:33px}
+  .accounting-brand>span{margin-top:3px;font-size:12px}
+  .accounting-mode .accounting-home{grid-column:2;grid-row:1;margin:0;padding:8px 10px;font-size:14px;gap:6px;white-space:nowrap}
+  .accounting-home .workspace-icon{display:none}
+  .accounting-mode .sidebar-logout{grid-column:3;grid-row:1;margin:0;width:auto}
+  .accounting-mode .sidebar-logout button{min-height:44px;width:auto;padding:8px 10px;font-size:14px}
+  .accounting-mode .sidebar-label,.accounting-mode .sidebar-footer,.accounting-mode nav[aria-label="Accounting navigation"]{display:none}
+  .mobile-account-select{display:grid;grid-column:1/-1;grid-row:2;gap:4px;color:#d5e3f3!important;font-size:13px!important}
+  .accounting-mode .mobile-account-select select{width:100%;min-height:46px;background:#fff;color:#17283e;border-radius:8px;border:1px solid #91a8c3;font-size:16px;font-weight:650}
+  .planner-main,.accounting-mode main{padding:12px}
+  .workspace-heading{padding:16px}
+  .workspace-notice{font-size:13px;line-height:1.45}
+  .accounting-mode .card,.planner-mode .card{padding:14px;margin:12px 0}
+  .accounting-mode .metric-grid{gap:9px;margin:12px 0}
+  .accounting-mode .metric-card{display:grid;grid-template-columns:44px 1fr;gap:4px 10px;padding:13px;min-height:0}
+  .metric-icon{grid-row:1/4;margin:0;align-self:center}
+  .accounting-mode .metric-card strong{font-size:25px}
+  .metric-label,.metric-note{grid-column:2}
+  .accounting-mode .quick-actions{grid-template-columns:1fr}
+  .accounting-mode .quick-actions button{display:grid;grid-template-columns:40px minmax(0,1fr);gap:3px 10px;align-items:center}
+  .quick-actions .quick-icon{grid-row:1/3;margin:0}
+  .quick-actions strong,.quick-actions button>span:last-child{grid-column:2}
+  .accounting-mode input:not([type="checkbox"]),.accounting-mode select,.accounting-mode textarea,.planner-mode input:not([type="checkbox"]),.planner-mode select,.planner-mode textarea{font-size:16px;min-height:44px;width:100%;max-width:100%;min-width:0}
+  .accounting-mode input[type="checkbox"],.planner-mode input[type="checkbox"]{width:20px;height:20px;accent-color:var(--accent)}
+  .accounting-mode main button,.planner-mode .plan-wrap button:not(.timeline-mark):not(.timeline-task-name){min-height:44px;font-size:14px}
+  .accounting-mode #itemForm,.accounting-mode #orderForm,.accounting-mode #taxForm,.planner-mode #plan-form{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+  .accounting-mode #itemForm label,.accounting-mode #orderForm label,.accounting-mode #taxForm label,.planner-mode #plan-form label{width:100%;min-width:0}
+  .accounting-mode #itemForm button,.accounting-mode #orderForm button,.accounting-mode #taxForm button,.planner-mode #plan-form button.primary,.accounting-mode #invoiceForm>button.primary{width:100%;min-height:46px;font-size:16px}
+  .accounting-mode .invoice-grid,.accounting-mode .invoice-bottom{grid-template-columns:minmax(0,1fr);gap:14px}
+  .accounting-mode .invoice-title{display:block}
+  .accounting-mode .invoice-title .balance{text-align:left;margin:12px 0 0}
+  .accounting-mode .invoice-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .accounting-mode .invoice-lines{display:block;min-width:0!important;width:100%}
+  .accounting-mode .invoice-lines thead,.planner-mode .plan-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+  .accounting-mode .invoice-lines tbody,.planner-mode .plan-table tbody{display:grid;gap:12px;width:100%}
+  .accounting-mode .invoice-lines tbody tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:11px;padding:12px;background:#f7fafe;border:1px solid #dce6f0;border-radius:10px}
+  .accounting-mode .invoice-lines td{display:flex;flex-direction:column;gap:5px;min-width:0;padding:0;border:0!important}
+  .accounting-mode .invoice-lines td:nth-child(1),.accounting-mode .invoice-lines td:nth-child(2),.accounting-mode .invoice-lines td:nth-child(7){grid-column:1/-1}
+  .accounting-mode .invoice-lines td::before{font-size:13px;font-weight:650;color:#405670}
+  .accounting-mode .invoice-lines td:nth-child(1)::before{content:"Product / service"}
+  .accounting-mode .invoice-lines td:nth-child(2)::before{content:"Description"}
+  .accounting-mode .invoice-lines td:nth-child(3)::before{content:"Quantity"}
+  .accounting-mode .invoice-lines td:nth-child(4)::before{content:"Rate (MVR)"}
+  .accounting-mode .invoice-lines td:nth-child(5)::before{content:"Amount"}
+  .accounting-mode .invoice-lines td:nth-child(6)::before{content:"Taxable"}
+  .accounting-mode .invoice-lines input,.accounting-mode .invoice-lines select{min-width:0!important}
+  .accounting-mode .invoice-lines button{width:100%}
+  .accounting-mode .invoice:has(.invoice-lines) .scroll{border:none;overflow:visible}
+  .accounting-mode .chart-toolbar label,.accounting-mode .chart-toolbar input{width:100%;min-width:0}
+  .accounting-mode .chart-actions,.accounting-mode .journal-buttons{flex-wrap:wrap}
+  .accounting-mode .journal-meta{grid-template-columns:minmax(0,1fr)}
+  .planner-mode .plan-sample-banner{display:grid;gap:8px}
+  .planner-mode .plan-sample-banner button{justify-self:start}
+  .planner-mode .plan-heading{display:grid;gap:12px;align-items:stretch}
+  .planner-heading-actions{width:100%}
+  .planner-mode .mobile-add-task{display:inline-flex;align-items:center;min-height:44px;color:#14614f!important;font-weight:700!important}
+  .planner-mode .plan-switch{display:grid;grid-template-columns:1fr 1fr;gap:4px;width:100%}
+  .planner-mode .plan-switch button{min-height:44px}
+  .planner-mode .plan-filters{display:grid;grid-template-columns:minmax(0,1fr);width:100%}
+  .planner-mode .plan-filters select{width:100%;min-width:0}
+  .planner-mode .plan-calendar-head{display:grid;grid-template-columns:44px minmax(0,1fr) 44px auto;gap:5px;align-items:center}
+  .planner-mode .plan-calendar-head button{min-height:44px;padding:6px}
+  .planner-mode .plan-calendar-head h4{font-size:15px;text-align:center}
+  .mobile-project-summary{display:grid;gap:9px;margin:12px 0}
+  .mobile-project-card{padding:12px;border:1px solid #d8e7e1;border-radius:10px;background:#f5faf8}
+  .mobile-project-head{display:flex;justify-content:space-between;align-items:start;gap:8px}
+  .mobile-project-head strong{font-size:14px;color:#23483c}
+  .mobile-project-head span{font-size:16px;font-weight:750;color:#167d69;white-space:nowrap}
+  .mobile-progress-track{display:flex;gap:3px;min-height:9px;margin:8px 0;border-radius:5px;overflow:hidden}
+  .mobile-progress-track i{min-width:0;border-radius:3px}
+  .mobile-progress-track i.plan-done{background:#72be9b!important}
+  .mobile-progress-track i.plan-pending{background:#82a9e3!important}
+  .mobile-progress-track i.plan-late{background:#e5a1a1!important}
+  .mobile-progress-counts{display:flex;justify-content:space-between;gap:5px;font-size:13px;color:#48685f}
+  .mobile-milestone-text{margin-top:6px;font-size:13px;font-weight:650;color:#167d69}
+  .mobile-timeline-hint{display:block!important;font-size:13px!important;margin:12px 0 6px!important;color:#56736a!important}
+  .planner-mode .timeline-line{grid-template-columns:122px repeat(var(--days),35px)}
+  .planner-mode .timeline-sticky{padding:7px;min-width:0}
+  .planner-mode .timeline-sticky .timeline-task-name{font-size:13px;line-height:1.3;min-height:32px}
+  .planner-mode .timeline-sticky span{font-size:11px;white-space:normal}
+  .planner-mode .timeline-task-status{max-width:100%;width:max-content}
+  .planner-mode .timeline-project .timeline-sticky strong{font-size:13px}
+  .planner-mode .timeline-task{min-height:87px}
+  .planner-mode .plan-calendar-scroll{overflow:hidden}
+  .planner-mode .plan-grid{min-width:0;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}
+  .planner-mode .plan-weekday{font-size:11px;padding:4px 0}
+  .planner-mode .plan-wrap .plan-day{min-width:0;min-height:54px;padding:5px 4px;gap:3px;align-items:center}
+  .planner-mode .plan-day .plan-number{font-size:14px}
+  .planner-mode .plan-day .plan-event{max-width:100%;width:100%;font-size:0;min-height:7px;padding:0;border-radius:3px}
+  .planner-mode .plan-day .plan-more{font-size:10px;white-space:nowrap}
+  .planner-mode .plan-day.plan-selected{padding:4px 3px}
+  .planner-mode .plan-legend{line-height:1.6}
+  .planner-mode .plan-table{display:block;min-width:0!important}
+  .planner-mode #plan-task-list .scroll{border:0;overflow:visible}
+  .planner-mode .plan-table tbody tr{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px;border:1px solid #e0eae6;border-radius:10px;background:#fafcfb}
+  .planner-mode .plan-table td{display:block;min-width:0;padding:0;border:0!important;overflow-wrap:anywhere}
+  .planner-mode .plan-table td:nth-child(1),.planner-mode .plan-table td:nth-child(4),.planner-mode .plan-table td[colspan]{grid-column:1/-1}
+  .planner-mode .plan-table td:nth-child(2)::before,.planner-mode .plan-table td:nth-child(3)::before{display:block;font-size:12px;font-weight:650;color:#557267;margin-bottom:3px}
+  .planner-mode .plan-table td:nth-child(2)::before{content:"Deadline"}
+  .planner-mode .plan-table td:nth-child(3)::before{content:"Status"}
+  .planner-mode .plan-table .plan-note{white-space:normal}
+  .planner-mode .plan-actions{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;white-space:normal}
+  .planner-mode .plan-table .plan-actions button{margin:0;padding:7px 4px;min-width:0;min-height:44px;font-size:13px}
+  #plan-task-list,#plan-form{scroll-margin-top:12px}
+}
+@media(max-width:360px){
+ .accounting-mode aside{grid-template-columns:minmax(0,1fr) auto auto;gap:5px;padding:10px 8px}
+ .accounting-brand .lf-brand>span:last-child{font-size:17px}
+ .accounting-mode .accounting-home,.accounting-mode .sidebar-logout button{padding:7px;font-size:13px}
+ .workspace-top{padding:9px;gap:4px}
+ .workspace-top .lf-brand{font-size:17px}
+ .workspace-top-actions .workspace-home,.workspace-top-actions .demo-logout button{font-size:13px;padding:7px}
+ .planner-main,.accounting-mode main{padding:9px}
+ .planner-mode .card,.accounting-mode .card{padding:11px}
+}
